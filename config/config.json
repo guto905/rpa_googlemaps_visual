@@ -1,0 +1,12 @@
+[
+  {
+    "tipo_estabelecimento": "Academias",
+    "cidade": "Ribeirão Preto, SP",
+    "quantidade": 5
+  },
+  {
+    "tipo_estabelecimento": "Restaurantes",
+    "cidade": "São Paulo, SP",
+    "quantidade": 5
+  }
+]

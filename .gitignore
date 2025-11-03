@@ -1,0 +1,11 @@
+.vscode/
+__pycache__/
+.env
+*.pyc
+outputs/
+rpa_gmaps.log
+.idea/
+.venv/
+*.egg-info/
+.installed.cfg
+.env.*

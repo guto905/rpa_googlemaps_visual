@@ -1,0 +1,13 @@
+version: "3.8"
+services:
+  rpa_googlemaps:
+    build: .
+    container_name: rpa_googlemaps
+    restart: unless-stopped
+    environment:
+      - HEADLESS=true
+      - OUTPUT_DIR=/app/outputs
+    volumes:
+      - ./outputs:/app/outputs
+      - ./config.json:/app/config.json
+    command: ["python", "-m", "src.main"]
